@@ -1,0 +1,85 @@
+2025-01-09 12:39:21,854 INFO API started
+2025-01-09 12:41:31,728 INFO API started
+2025-01-09 12:46:31,597 INFO API started
+2025-01-09 12:48:08,390 INFO API started
+2025-01-09 12:49:16,561 INFO middle ware triggered
+2025-01-09 12:49:20,453 INFO API started
+2025-01-09 12:49:27,564 INFO middle ware triggered
+2025-01-09 12:49:27,565 ERROR error occred
+2025-01-09 12:49:27,630 WARNING (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\MY PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-01-09 12:51:44,500 INFO API started
+2025-01-09 12:51:54,972 INFO API started
+2025-01-09 12:52:03,916 INFO middle ware triggered
+2025-01-09 12:52:03,916 ERROR error occred
+2025-01-09 12:52:04,094 WARNING (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\MY PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-01-09 12:55:09,065 INFO middle ware triggered
+2025-01-09 12:55:09,066 ERROR error occred
+2025-01-09 12:59:50,228 INFO API started
+2025-01-09 13:00:05,582 INFO middle ware triggered
+2025-01-09 13:00:05,585 ERROR error occred
+2025-01-09 13:00:05,730 INFO {'URL': '/auth/login', 'method': 'POST', 'body': <bound method Request.body of <starlette.middleware.base._CachedRequest object at 0x0000019635F76780>>}
+2025-01-09 13:00:05,780 WARNING (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\MY PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-01-09 13:01:15,588 INFO API started
+2025-01-09 13:01:17,191 INFO middle ware triggered
+2025-01-09 13:01:17,210 ERROR error occred
+2025-01-09 13:01:17,331 INFO {'URL': '/auth/login', 'method': 'POST', 'body': <method-wrapper '__str__' of method object at 0x0000021CA2EB8400>}
+2025-01-09 13:01:17,354 WARNING (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\MY PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-01-09 13:04:40,016 INFO middle ware triggered
+2025-01-09 13:04:40,017 ERROR error occred
+2025-01-09 13:04:40,043 INFO {'URL': '/auth/login', 'method': 'POST', 'body': <method-wrapper '__str__' of method object at 0x0000021CA2FEBA40>}
+2025-01-09 13:08:56,611 INFO API started
+2025-01-09 13:09:00,884 INFO API started
+2025-01-09 13:11:21,718 INFO API started
+2025-01-09 13:15:04,692 INFO API started
+2025-01-09 21:39:01,864 INFO API started
+2025-01-09 21:39:26,565 INFO API started
+2025-01-09 21:39:31,721 INFO middle ware triggered
+2025-01-09 21:39:31,721 ERROR error occred
+2025-01-09 21:39:31,866 INFO {'URL': '/auth/login', 'method': 'POST', 'body': <method-wrapper '__str__' of method object at 0x0000021A420DC440>}
+2025-01-09 21:39:31,899 WARNING (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\MY PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-01-09 21:40:03,223 INFO API started
+2025-01-09 21:40:45,592 INFO API started
+2025-01-09 21:42:28,834 INFO API started
+2025-01-09 21:44:13,397 INFO API started
+2025-01-09 21:44:21,051 INFO API started
+2025-01-09 21:44:22,542 INFO middle ware triggered
+2025-01-09 21:44:22,543 ERROR error occred
+2025-01-09 21:44:22,709 WARNING (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\MY PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-01-09 21:44:23,508 INFO {'URL': '/auth/login', 'method': 'POST', 'body': <bound method Request.body of <starlette.middleware.base._CachedRequest object at 0x00000201617CA630>>, 'run_time': 0.9654231071472168}
+2025-01-09 22:07:11,904 INFO API started
+2025-01-09 22:09:14,052 ERROR error occured
+2025-01-09 22:09:14,238 INFO API started
+2025-01-09 22:11:28,326 ERROR error occured
+2025-01-09 22:11:28,383 INFO API started
+2025-01-09 22:12:39,650 ERROR error occured
+2025-01-09 22:12:39,727 INFO API started

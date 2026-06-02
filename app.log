@@ -1,0 +1,14 @@
+2025-01-09 05:36:30,691 -230974927309 INFO API started
+2025-01-09 05:37:46,705 -230974927309 INFO API started
+2025-01-09 05:39:02,081 -230974927309 INFO API started
+2025-01-09 05:40:22,944 -230974927309 INFO API started
+2025-01-09 05:42:06,277 INFO API started
+2025-01-09 05:42:14,405 INFO middle ware triggered
+2025-01-09 05:42:14,463 WARNING (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\MY PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-01-09 05:43:30,897 INFO API started
+2025-01-09 12:38:46,277 INFO API started
